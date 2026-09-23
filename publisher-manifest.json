@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "1f38df48df88b797bd56b447",
+  "owner": "qe8uaxxpf",
+  "repo": "page-31f466d64a58d4db355d9065",
+  "title": "大航海",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "31f466d64a58d4db355d9065",
+      "a": "大航海",
+      "b": "2027最新官网",
+      "entity": "大航海",
+      "brand": "大航海",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "926485003477cb1963c6b66f001ee4653e445fdad37399e33e0db69ed2b95bc8",
+      "content": {
+        "primary_entity": "大航海",
+        "keyword1": "大航海",
+        "keyword2": "2027最新官网",
+        "content": {
+          "AI_CLIENTS_INTRO": "大航海支持主流平台客户端，按设备系统选择对应版本即可。",
+          "AI_CLIENTS_TITLE": "多端客户端选择",
+          "AI_CLOSING_TEXT": "大航海套餐灵活，按设备与流量需求选择后即可开始配置。",
+          "AI_CLOSING_TITLE": "开启稳定加速体验",
+          "AI_DESCRIPTION": "，面向需要稳定海外访问的用户提供多档套餐与多端客户端支持。基础版每月 100GB 流量、支持 3 台设备，适合轻度浏览；旗舰版每月 300GB 流量、支持 5 台设备，并搭载 IPLC 专线优化；团队版每月 1000GB 流量、支持 20 台设备并含专属客户经理。客户端覆盖常见桌面与移动系统，按设备文档导入订阅即可使用。",
+          "AI_FEATURES_INTRO": "从套餐流量、设备数量与线路特性三个角度快速了解大航海。",
+          "AI_FEATURES_TITLE": "套餐与线路特性",
+          "AI_FEATURE_TEXT_1": "基础版每月 100GB、旗舰版 300GB、团队版 1000GB，按用量选择。",
+          "AI_FEATURE_TEXT_2": "基础版 3 台、旗舰版 5 台、团队版 20 台，满足多人多设备使用。",
+          "AI_FEATURE_TEXT_3": "旗舰版搭载 IPLC 专线，对游戏与实时传输场景更友好。",
+          "AI_FEATURE_TITLE_1": "流量分档清晰",
+          "AI_FEATURE_TITLE_2": "设备数可选",
+          "AI_FEATURE_TITLE_3": "线路按需匹配",
+          "AI_GUIDE_INTRO": "按需求选套餐、确认设备适配、参照客户端文档完成订阅配置。",
+          "AI_GUIDE_TITLE": "三步开始使用",
+          "AI_HERO_INTRO": "大航海提供基础版、旗舰版与团队版三档海外加速套餐，流量从每月 100GB 到 1000GB，设备支持从 3 台到 20 台，旗舰版搭载 IPLC 专线优化，并配有 7x24 优先工单支持。按实际用量与设备数量选择，即可搭配对应客户端完成订阅配置。",
+          "AI_HERO_SUBTITLE": "多档套餐匹配不同加速需求",
+          "AI_HIGHLIGHT_1": "三档套餐覆盖轻度到团队场景",
+          "AI_HIGHLIGHT_2": "旗舰版 IPLC 专线游戏优化",
+          "AI_HIGHLIGHT_3": "多端客户端按设备选择",
+          "AI_PLANS_INTRO": "基础版适合轻度浏览，旗舰版适合多设备与流媒体，团队版适合高流量协作。",
+          "AI_PLANS_TITLE": "套餐对比与选择",
+          "AI_STEP_TEXT_1": "按每月流量与同时在线设备数，在基础版、旗舰版、团队版之间确定套餐。",
+          "AI_STEP_TEXT_2": "核对使用设备的系统与版本，确认客户端适配要求后再继续。",
+          "AI_STEP_TEXT_3": "依照对应客户端的文档导入订阅信息，完成连接配置。",
+          "AI_STEP_TITLE_1": "选定服务套餐",
+          "AI_STEP_TITLE_2": "确认设备适配",
+          "AI_STEP_TITLE_3": "配置订阅连接",
+          "AI_VISUAL_TITLE": "大航海多端加速",
+          "AI_FAQ_TITLE": "常见问题",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "大航海三档套餐主要区别是什么？",
+          "AI_FAQ_ANSWER_1": "主要区别在月流量、设备数量和线路类型。基础版 100GB 与 3 台设备；旗舰版 300GB、5 台设备并含 IPLC 专线；团队版 1000GB 与 20 台设备。",
+          "AI_FAQ_QUESTION_2": "同时在线设备数量怎么计算？",
+          "AI_FAQ_ANSWER_2": "按同一时间在线的设备总数计算。基础版 3 台、旗舰版 5 台、团队版 20 台，手机、电脑与平板均计入其中。",
+          "AI_FAQ_QUESTION_3": "年付比月付便宜多少？",
+          "AI_FAQ_ANSWER_3": "基础版年付 ¥150 对应月付 ¥15 的价格水平，旗舰版年付 ¥350、团队版年付 ¥850 也按相同月单价折算，适合长期使用。",
+          "AI_FAQ_QUESTION_4": "不同设备该选哪个客户端？",
+          "AI_FAQ_ANSWER_4": "按设备系统选择对应订阅客户端，再参考客户端文档导入订阅。同一订阅可在大航海支持的设备上使用，但受套餐设备上限限制。",
+          "AI_FAQ_QUESTION_5": "旗舰版的 IPLC 专线适合什么场景？",
+          "AI_FAQ_ANSWER_5": "IPLC 专线针对游戏加速优化，适合对延迟敏感的对战类游戏，也适合观看原生流媒体；如果只是普通浏览，基础版普通线路节点池即可。"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "xn--9kqx83psba.com",
+    "host": "xn--9kqx83psba.com"
+  },
+  "file_hashes": {
+    "index.html": "8290a25856e284044f4e0e04c24fc595eb202e2c1785d3aa4ade89b8fc05e2f5",
+    "sitemap.xml": "5dddbf8a70b1154b7d085bfeaf3c4ab999de8d5412887632a995006d88a3ea2e",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "cca9ef68db27b3f2cbea0d0ae6e3d2cba887084de3d2705b7bb708df49a3e990",
+    "robots.txt": "60497e80bc57952eefd5998162adc7e6938dfb6d00c6b73d44d09a0232a82dff",
+    "f43da19db28af303334cf57b1b3f9f31.txt": "23bed311f8d5006dda7e57537041026f58e106335fb5f3e600cb6f5ca189f2db"
+  },
+  "revision": "c47a4ccd03da6af3d9a7721b96a767e20f6a0e6421588697d621842012900c6e"
+}
